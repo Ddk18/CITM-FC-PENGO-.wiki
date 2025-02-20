@@ -1,0 +1,1 @@
+![](https://i0.wp.com/www.msxblog.es/wp-content/uploads/2010/05/pengo_msx_cover.jpg?fit=700%2C430&ssl=1&w=640)
