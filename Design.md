@@ -1,8 +1,9 @@
 ##  Narrative Structure and Gameplay  
 In "Pengo," the main character is a penguin named Pengo who is in a maze of ice blocks within Antarctica. The goal is to eliminate the Sno-Bees, which hatch from secret eggs inside some of the blocks. To do this, Pengo must push ice blocks to crush the Sno-Bees or shake the maze walls to stun them and then destroy them. Additionally, aligning three diamond blocks in a row stuns all enemies on screen, giving Pengo an advantage. The narrative focuses on Pengo's survival as he navigates through the maze, using the environment to his advantage to defeat the Sno-Bees and advance through levels.
+
 Also, while scaping from the maze, you will get points by doing different specific things:
--Crambling an ice block: 30 points
--Squashing Sno-Bees beetwen the ice blocks: 
+* -Crambling an ice block: 30 points
+* -Squashing Sno-Bees beetwen the ice blocks: 
 ·1 Sno-Bee --> 400 points
 ·2 Sno-Bees at once --> 1600 points
 ·3 Sno-Bees at once --> 3200 points
