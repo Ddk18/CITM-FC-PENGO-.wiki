@@ -13,7 +13,7 @@ Also, while scaping from the maze, you will get points by doing different specif
 * -Crushing an ice block containing a Sno-Bee egg: 500 points
 ### -Lining up jewel blocks: 
 * Against a wall --> 5000 points
-* ·Inside the ice field --> 10000 points
+* Inside the ice field --> 10000 points
 ### -Time-Bonus points for destroying Sno-Bess (seconds):
 * 0 to 19 --> 5000
 * 20 to 29 --> 2000
