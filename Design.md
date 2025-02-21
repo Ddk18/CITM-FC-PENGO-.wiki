@@ -26,7 +26,4 @@ Also, while scaping from the maze, you will get points by doing different specif
 The levels in Pengo only vary in their difficulty, meaning the maximum duration, the patterns of the Sno-Bees, and the map generation, all of which become more challenging with each level.
 
 ## Controls
-The controls are based on movement assisted by the arrow keys (in pc) and a designated button (in this case, the spacebar to push the blocks).
-
-//mirar como mover las paredes del laberinto
-
+The controls are based on movement assisted by the arrow keys (in pc) and a designated button (in this case, the spacebar to push the blocks and to move the edges of the map’s boundaries.).
