@@ -9,7 +9,7 @@ Pengo is an arcade video game created by Coreland in 1982 for Sega. In it, the p
 ![](https://i0.wp.com/www.msxblog.es/wp-content/uploads/2010/05/pengo_msx_cover.jpg?fit=700%2C430&ssl=1&w=640)
 
 ## Members
-### Enzo Anisa 
+### [Enzo Anisa](https://github.com/Ddk18) 
 ### [Genís Garrido](https://github.com/Patatus5)
 ### [Marc Marimon](https://github.com/Eclair-mmj)
 
