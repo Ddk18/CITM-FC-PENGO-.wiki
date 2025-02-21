@@ -15,8 +15,8 @@ Pengo is an arcade video game created by Coreland in 1982 for Sega. In it, the p
 
 ## Index
 
-[Art]
-[Audio]
-[Design]
+[[Art]](https://github.com/Ddk18/CITM-FC-PENGO-/wiki/Arte)
+[[Audio]](https://github.com/Ddk18/CITM-FC-PENGO-/wiki/Audio)
+[ [Design]](https://github.com/Ddk18/CITM-FC-PENGO-/wiki/Design)
 [[General analysis]](https://github.com/Ddk18/CITM-FC-PENGO-/wiki/Analisis-General)
-[UI]
+[[UI]](https://github.com/Ddk18/CITM-FC-PENGO-/wiki/UI)
