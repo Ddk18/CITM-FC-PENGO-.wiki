@@ -1,7 +1,7 @@
 Pengo is an arcade maze video game that was developed by Coreland and published by Sega in 1982. The player will be controlling Pengo, a red penguin, who must navigate through an ice block maze to eliminate blob-like creatures called Sno-Bees. The game is similar to other maze games like Pac-Man and Qix where the player will be navigating through a maze while avoiding or eliminating enemies.
 
 ## History of the Game
-### ### Original Creators:
+### Original Creators:
 The game was developed by Nobuo Kodera, Tsutomu Iwane, Akira Nakakuma, and Shinji Egi.
 
 ### Release Date:
