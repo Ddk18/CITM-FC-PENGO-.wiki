@@ -4,7 +4,7 @@
 
 
 # Pengo
-Pengo es un videojuego arcade creado por Coreland de 1982 para Sega. En él, el jugador controla a Pengo, un pingüino que se mueve alrededor de un laberinto de bloques de hielo, con el objetivo de derrotar a unos enemigos llamados "Sno-Bees" aplastándolos contra los bloques. El juego salió a la luz en Japón el 26 de septiembre de 1982, y más tarde se puso a la venta en Estado Unidos en octubre y en Europa en diciembre de ese año.
+Pengo is an arcade video game created by Coreland in 1982 for Sega. In it, the player controls Pengo, a penguin who moves around a maze of ice blocks with the goal of defeating enemies called "Sno-Bees" by crushing them against the blocks. The game was released in Japan on September 26, 1982, and later went on sale in the United States in October and in Europe in December of that year.
 
 ![](https://i0.wp.com/www.msxblog.es/wp-content/uploads/2010/05/pengo_msx_cover.jpg?fit=700%2C430&ssl=1&w=640)
 
