@@ -4,9 +4,9 @@ In "Pengo," the main character is a penguin named Pengo who is in a maze of ice 
 Also, while scaping from the maze, you will get points by doing different specific things:
 * -Crambling an ice block: 30 points
 * -Squashing Sno-Bees beetwen the ice blocks: 
-·1 Sno-Bee --> 400 points
-·2 Sno-Bees at once --> 1600 points
-·3 Sno-Bees at once --> 3200 points
+1. Sno-Bee --> 400 points
+2. Sno-Bees at once --> 1600 points
+3. Sno-Bees at once --> 3200 points
 -Destroy a frozen Sno-Bee by:
 ·Running over it --> 100 points
 ·Squashing it with an ice block --> 400 points
