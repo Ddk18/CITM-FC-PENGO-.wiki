@@ -27,3 +27,4 @@ The levels in Pengo only vary in their difficulty, meaning the maximum duration,
 
 ## Controls
 The controls are based on movement assisted by the arrow keys (in pc) and a designated button (in this case, the spacebar to push the blocks and to move the edges of the map’s boundaries.).
+To move Pengo, use the joystick or D-Pad in the desired direction (up, down, left, right). To push and crush ice blocks, press the "A" button on an Xbox controller or the "Circle" button on a PlayStation controller. To start the game, press the "Start" button.
