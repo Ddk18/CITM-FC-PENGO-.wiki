@@ -18,3 +18,6 @@ Pengo had interactive mazes where players would push ice blocks to kill enemies,
 
 ### Platforms:
 Arcade, Atari 2600, Atari 5200, Atari 8-bit, Game Gear
+
+### Mode:
+1-2 players alternating
