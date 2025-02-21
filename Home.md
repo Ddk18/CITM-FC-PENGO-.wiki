@@ -11,7 +11,7 @@ Pengo is an arcade video game created by Coreland in 1982 for Sega. In it, the p
 ## Members
 ### Enzo Anisa 
 ### [Genís Garrido](https://github.com/Patatus5)
-### Marc Marimon
+### [Marc Marimon](https://github.com/Eclair-mmj)
 
 ## Index
 
