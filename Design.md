@@ -26,5 +26,5 @@ Also, while scaping from the maze, you will get points by doing different specif
 The levels in Pengo only vary in their difficulty, meaning the maximum duration, the patterns of the Sno-Bees, and the map generation, all of which become more challenging with each level.
 
 ## Controls
-The controls are based on movement assisted by the arrow keys (in pc) and a designated button (in this case, the spacebar to push the blocks and to move the edges of the map’s boundaries.).
+The controls are based on movement assisted by the arrow keys (in pc), to move up, down, left and right, and a designated button (in this case, the spacebar to push the blocks) and to move the edges of the map’s boundaries, the "shift" key is the most typical.
 To move Pengo, use the joystick or D-Pad in the desired direction (up, down, left, right). To push and crush ice blocks, press the "A" button on an Xbox controller or the "Circle" button on a PlayStation controller. To start the game, press the "Start" button.
