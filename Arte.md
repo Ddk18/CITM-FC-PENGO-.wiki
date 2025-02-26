@@ -20,7 +20,7 @@
 ![](https://github.com/Ddk18/CITM-FC-PENGO-/blob/main/sprites/pinguinos/pinguino%208.png)
 ![](https://github.com/Ddk18/CITM-FC-PENGO-/blob/main/sprites/pinguinos/pinguino%209.png)
 ![](https://www.spriters-resource.com/resources/sheets/83/85646.png?updated=1555783655)
-* Background and map sprites
+## Background and map sp## rites
 
 ![](https://www.spriters-resource.com/resources/sheets/113/116325.png?updated=1556496547)
-* Miscelaneous sprites
+## Miscelaneous sprites
