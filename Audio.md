@@ -22,3 +22,5 @@ https://youtu.be/UIczF4PMyc8
 https://youtu.be/8NpN_vpBVkU
 ### Pengo (Arcade Music) 12 Name Entry
 https://youtu.be/MLvpVyInoJo
+### Pengo (Death Sound)
+https://www.youtube.com/watch?v=qqZQnQW3g3E
